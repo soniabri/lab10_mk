@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { categories } from '../utils/catalog.js';
 import { money } from '../utils/formatters.js';
 import ProductImage from './ProductImage.jsx';
+import CartButton from './CartButton.jsx';
 import styles from './ProductCard.module.css';
 
 export default function ProductCard({ product, from }) {
@@ -26,6 +27,7 @@ export default function ProductCard({ product, from }) {
             {product.inStock ? 'В наличии' : 'Нет в наличии'}
           </span>
         </div>
+        <CartButton className={styles.add} product={product} />
       </div>
     </article>
   );

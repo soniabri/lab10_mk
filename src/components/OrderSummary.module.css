@@ -1,0 +1,14 @@
+.summary {
+  align-self: start;
+  padding: clamp(16px, 3vw, 22px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.summary h2 { margin: 0 0 14px; letter-spacing: -.025em; font-size: 1.22rem; }
+.summary dl { margin: 0; }
+.summary dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 9px; padding-block: 6px; }
+.summary dd { margin: 0; font-weight: 720; }
+.summary .total { margin-top: 8px; padding-top: 13px; border-top: 1px solid var(--line); font-size: 1.12rem; font-weight: 800; }
+.note { margin: 9px 0 0; color: var(--muted); font-size: .82rem; }
+.summary a { width: 100%; margin-top: 14px; }

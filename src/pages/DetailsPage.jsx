@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
-import { useLocation, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { getProduct } from '../api/client.js';
+import CartButton from '../components/CartButton.jsx';
 import ProductImage from '../components/ProductImage.jsx';
 import StatusView from '../components/StatusView.jsx';
 import { useAsyncResource } from '../hooks/useAsyncResource.js';
@@ -42,6 +43,10 @@ export default function DetailsPage() {
               <p className={product.inStock ? styles.available : styles.unavailable}>
                 {product.inStock ? 'В наличии' : 'Нет в наличии'}
               </p>
+              <div className={styles.actions}>
+                <CartButton product={product} />
+                <Link className="button button-secondary" to="/cart">Открыть корзину</Link>
+              </div>
             </div>
           </article>
         )}

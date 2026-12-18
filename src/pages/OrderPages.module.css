@@ -1,0 +1,38 @@
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(252px, .48fr);
+  gap: 18px;
+  align-items: start;
+}
+.listHeader { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+.listHeader p { margin: 0; color: var(--muted); }
+.items { margin: 0; padding: 0; list-style: none; }
+.item {
+  display: grid;
+  grid-template-areas: "image copy quantity total";
+  grid-template-columns: 66px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px 13px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.item + .item { margin-top: 9px; }
+.thumbnail { grid-area: image; overflow: hidden; border-radius: 8px; }
+.itemCopy { grid-area: copy; display: flex; flex-direction: column; min-width: 0; }
+.itemCopy a { font-weight: 720; text-decoration: none; overflow-wrap: anywhere; }
+.itemCopy a:hover { color: var(--accent); text-decoration: underline; }
+.itemCopy span { color: var(--muted); font-size: .82rem; }
+.quantity { grid-area: quantity; display: flex; align-items: center; gap: 6px; }
+.quantity button { min-height: 36px; width: 34px; padding: 4px; }
+.quantity span { min-width: 1.5em; text-align: center; }
+.lineEnd { grid-area: total; display: flex; flex-direction: column; align-items: end; gap: 4px; }
+.remove { border: 0; padding: 3px 0; background: transparent; color: var(--danger); font-size: .8rem; }
+.remove:hover { text-decoration: underline; }
+@media (max-width: 840px) {
+  .item { grid-template-areas: "image copy copy" "image quantity total"; grid-template-columns: 54px auto minmax(0, 1fr); column-gap: 8px; }
+}
+@media (max-width: 680px) {
+  .columns { grid-template-columns: minmax(0, 1fr); }
+}
