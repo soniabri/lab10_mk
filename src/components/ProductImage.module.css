@@ -3,7 +3,7 @@
   overflow: hidden;
   aspect-ratio: 1;
   min-width: 0;
-  background: #e9ebf5;
+  background: #eeeeee;
 }
 .image, .sprite { position: absolute; max-width: none; }
 .image { inset: 0; width: 100%; height: 100%; object-fit: cover; }

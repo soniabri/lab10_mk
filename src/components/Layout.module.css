@@ -1,13 +1,15 @@
 .layout {
   display: grid;
-  grid-template-areas: "header" "main";
-  grid-template-rows: auto 1fr;
+  grid-template-areas: "header" "main" "footer";
+  grid-template-rows: auto 1fr auto;
   min-height: 100vh;
 }
 
 .header { grid-area: header; background: var(--paper); border-bottom: 1px solid var(--line); }
 .main { grid-area: main; min-width: 0; padding-block: 26px 56px; }
-.main, .headerInner {
+.footer { grid-area: footer; background: var(--paper); border-top: 1px solid var(--line); color: var(--muted); }
+.footerInner { padding-block: 16px; }
+.main, .headerInner, .footerInner {
   width: min(calc(100% - var(--gutter) * 2), var(--layout-width));
   margin-inline: auto;
 }
@@ -22,7 +24,6 @@
 
 .headerInner { min-height: 68px; padding-block: 9px; }
 .brand { text-decoration: none; font-weight: 850; font-size: 1.65rem; letter-spacing: -.06em; }
-.brandDot { color: var(--accent); }
 .navigation { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .navigation a {
   display: inline-flex;

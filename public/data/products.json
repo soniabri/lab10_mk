@@ -16,12 +16,12 @@
   },
   {
     "id": "mono-speaker", "title": "Колонка Mono", "category": "audio",
-    "price": 5290, "inStock": false, "rating": 4.6, "image": "images/catalog.png", "imageTile": 3,
+    "price": 5290, "inStock": true, "rating": 4.6, "image": "images/catalog.png", "imageTile": 3,
     "description": "Компактная настольная колонка в матовом корпусе. Подключается по Bluetooth и помещается рядом с ноутбуком."
   },
   {
     "id": "beam-lamp", "title": "Лампа Beam", "category": "accessories",
-    "price": 6390, "inStock": true, "rating": 4.7, "image": "images/catalog.png", "imageTile": 4,
+    "price": 6390, "inStock": false, "rating": 4.7, "image": "images/catalog.png", "imageTile": 4,
     "description": "Регулируемая настольная лампа с направленным светом. Синяя стойка и поворотный плафон подходят для чтения и работы с бумагами."
   },
   {
