@@ -17,8 +17,7 @@ export default function Layout() {
       <header className={styles.header}>
         <div className={styles.headerInner}>
           <Link className={styles.brand} to="/" aria-label="Фокус. Главная">
-            <span className={styles.brandIcon} aria-hidden="true">Ф</span>
-            <span>Фокус<span className={styles.brandDot}>.</span></span>
+            Фокус<span className={styles.brandDot}>.</span>
           </Link>
           <nav className={styles.navigation} aria-label="Главное меню">
             <NavLink to="/" end>Каталог</NavLink>
@@ -32,12 +31,6 @@ export default function Layout() {
         {storageError && <p className="field-error" role="status">Браузер не может сохранить корзину.</p>}
         <Outlet />
       </main>
-      <footer className={styles.footer}>
-        <div className={styles.footerInner}>
-          <Link className={styles.footerBrand} to="/">Фокус.</Link>
-          <p>Учебный интернет-магазин · Лабораторная № 10</p>
-        </div>
-      </footer>
     </div>
   );
 }

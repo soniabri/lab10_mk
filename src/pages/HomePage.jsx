@@ -15,7 +15,8 @@ export default function HomePage() {
   const location = useLocation();
   const [params, setParams] = useSearchParams();
   const query = params.get('q') ?? '';
-  const category = params.get('category') ?? '';
+  const categoryParam = params.get('category');
+  const category = Object.hasOwn(categories, categoryParam) ? categoryParam : '';
   const min = params.get('min') ?? '';
   const max = params.get('max') ?? '';
   const inStock = params.get('stock') === '1';
@@ -75,7 +76,7 @@ export default function HomePage() {
           </div>
         </div>
         <FilterBar
-          filters={{ category: Object.hasOwn(categories, category) ? category : '', min, max, inStock }}
+          filters={{ category, min, max, inStock }}
           errors={errors}
           onChange={changeFilter}
           onReset={resetFilters}

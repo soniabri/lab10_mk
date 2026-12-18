@@ -1,3 +1,5 @@
+import { priceValue } from './validators.js';
+
 export const categories = {
   input: 'Клавиатуры и мыши',
   audio: 'Аудио',
@@ -7,8 +9,8 @@ export const categories = {
 export function filterProducts(products, { category, min, max, inStock }) {
   return products.filter((product) =>
     (!category || product.category === category) &&
-    (!min || product.price >= Number(min)) &&
-    (!max || product.price <= Number(max)) &&
+    (!min || product.price >= priceValue(min)) &&
+    (!max || product.price <= priceValue(max)) &&
     (!inStock || product.inStock),
   );
 }
