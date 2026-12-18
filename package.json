@@ -1,0 +1,21 @@
+{
+  "name": "focus-shop-lab10",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5175",
+    "build": "vite build",
+    "lint": "oxlint --deny-warnings src vite.config.js"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "oxlint": "1.97.0",
+    "vite": "6.4.6"
+  }
+}

@@ -1,0 +1,26 @@
+.filters {
+  align-self: start;
+  padding: 16px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.heading, .prices, .stock { display: flex; align-items: center; gap: 9px; }
+.heading { justify-content: space-between; margin-bottom: 15px; }
+.heading h3 { margin: 0; font-size: 1.03rem; }
+.label { display: block; margin-bottom: 6px; color: var(--muted); font-size: .82rem; font-weight: 650; }
+.reset {
+  padding: 2px 0;
+  border: 0;
+  color: var(--accent-strong);
+  background: transparent;
+  font-size: .8rem;
+  font-weight: 650;
+}
+.reset:hover { text-decoration: underline; }
+.prices { align-items: flex-start; margin-block: 14px; }
+.priceField { flex: 1 1 0; min-width: 0; }
+.priceField p { overflow-wrap: anywhere; }
+.stock { font-size: .91rem; font-weight: 600; }
+.stock input { width: 17px; height: 17px; accent-color: var(--accent); margin: 0; }

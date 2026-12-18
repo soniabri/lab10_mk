@@ -1,0 +1,23 @@
+.wrapper { margin-top: 16px; }
+.product {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  max-width: 1050px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper);
+}
+.copy { padding: clamp(20px, 4vw, 46px); }
+.category { color: var(--accent-strong); font-size: .87rem; font-weight: 700; }
+.description { max-width: 45ch; color: var(--muted); }
+.rating { color: #79500d; font-weight: 650; }
+.price { margin: 20px 0 3px; font-size: 1.8rem; font-weight: 800; }
+.available, .unavailable { margin: 0 0 14px; font-size: .86rem; font-weight: 700; }
+.available { color: var(--positive); }
+.unavailable { color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 9px; }
+@media (max-width: 650px) {
+  .product { grid-template-columns: minmax(0, 1fr); }
+}

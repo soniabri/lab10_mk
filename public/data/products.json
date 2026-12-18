@@ -1,0 +1,32 @@
+[
+  {
+    "id": "key-65", "title": "Клавиатура Key 65", "category": "input",
+    "price": 7490, "inStock": true, "rating": 4.9, "image": "images/catalog.png", "imageTile": 0,
+    "description": "Компактная механическая клавиатура в графитовом корпусе. Формат 65% оставляет на столе место для мыши и сохраняет отдельные клавиши со стрелками."
+  },
+  {
+    "id": "arc-mouse", "title": "Мышь Arc Wireless", "category": "input",
+    "price": 4190, "inStock": true, "rating": 4.8, "image": "images/catalog.png", "imageTile": 1,
+    "description": "Беспроводная мышь с тихими кнопками, боковым упором для большого пальца и зарядкой через USB-C. Подходит для работы за общим столом."
+  },
+  {
+    "id": "studio-headphones", "title": "Наушники Studio", "category": "audio",
+    "price": 11990, "inStock": true, "rating": 4.9, "image": "images/catalog.png", "imageTile": 2,
+    "description": "Полноразмерные наушники в кремовом цвете. Мягкие амбушюры и активное шумоподавление помогают сосредоточиться в шумном помещении."
+  },
+  {
+    "id": "mono-speaker", "title": "Колонка Mono", "category": "audio",
+    "price": 5290, "inStock": false, "rating": 4.6, "image": "images/catalog.png", "imageTile": 3,
+    "description": "Компактная настольная колонка в матовом корпусе. Подключается по Bluetooth и помещается рядом с ноутбуком."
+  },
+  {
+    "id": "beam-lamp", "title": "Лампа Beam", "category": "accessories",
+    "price": 6390, "inStock": true, "rating": 4.7, "image": "images/catalog.png", "imageTile": 4,
+    "description": "Регулируемая настольная лампа с направленным светом. Синяя стойка и поворотный плафон подходят для чтения и работы с бумагами."
+  },
+  {
+    "id": "lift-stand", "title": "Подставка Lift", "category": "accessories",
+    "price": 3490, "inStock": true, "rating": 4.7, "image": "images/catalog.png", "imageTile": 5,
+    "description": "Складная алюминиевая подставка под ноутбук. Регулировка наклона помогает поднять экран, а мягкие накладки удерживают устройство на месте."
+  }
+]
